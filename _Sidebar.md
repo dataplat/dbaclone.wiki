@@ -8,6 +8,7 @@
 
 * [Create Image](https://github.com/sqlcollaborative/dbaclone/wiki/Create-Image)
 * [Get Image](https://github.com/sqlcollaborative/dbaclone/wiki/Get-Image)
+* [Remove Image](https://github.com/sqlcollaborative/dbaclone/wiki/Remove-Image)
 
 **Clones**
 
