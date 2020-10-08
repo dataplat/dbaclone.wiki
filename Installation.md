@@ -1,5 +1,3 @@
-# Installation
-
 The PowerShell Gallery and the command Install-Module are natively available in Windows 10 and Windows Server 2016.  
 If you run Windows 7, 8, Server 2012 & below you can either install PackageManagement from powershellgallery.com or simply skip to method 2.
 
