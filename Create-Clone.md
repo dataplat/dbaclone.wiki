@@ -9,7 +9,7 @@ The following command creates a clone on the instance SQLDB3. The clone will be 
 The clone will be based on the latest image of database DB1
 	
 ```powershell
-New-PSDCClone -SqlInstance SQLDB3 -CloneName DB1_Clone2 -Database DB1 -LatestImage 
+New-DcnClone -SqlInstance SQLDB3 -CloneName DB1_Clone2 -Database DB1 -LatestImage 
 ```
 
 By default the location of the clone will be in a folder called “clones” in the default data folder of the SQL Server instance.
