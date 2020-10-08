@@ -10,7 +10,7 @@ The following command will create an image on the same instance that hosts the s
 The image will be saved in the file share “\\sqldb1\dbaclone\images” and during run-time a full backup will be created to get the latest data.
 	
 ```powershell
-New-DcnCImage -SourceSqlInstance SQLDB1 -DestinationSqlInstance SQLDB1 -ImageNetworkPath \\sqldb1\dbaclone\images -Database DB1 -CreateFullBackup
+New-DcnImage -SourceSqlInstance SQLDB1 -DestinationSqlInstance SQLDB1 -ImageNetworkPath \\sqldb1\dbaclone\images -Database DB1 -CreateFullBackup
 ```
 
  
