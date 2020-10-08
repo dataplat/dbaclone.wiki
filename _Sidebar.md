@@ -10,3 +10,5 @@
 * [Get Image](https://github.com/sqlcollaborative/dbaclone/wiki/Get-Image)
 
 **Clones**
+
+* [Create Clone](https://github.com/sqlcollaborative/dbaclone/wiki/Create-Clone)
