@@ -1,5 +1,3 @@
-# Download
-
 dbaclone has just been released and there will be new releases often. It will get better the more suggestions, bug reports and feedback we get.
 Minimum Requirements
 
