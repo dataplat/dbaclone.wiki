@@ -13,3 +13,5 @@
 **Clones**
 
 * [Create Clone](https://github.com/sqlcollaborative/dbaclone/wiki/Create-Clone)
+* [Get Clone](https://github.com/sqlcollaborative/dbaclone/wiki/Get-Clone)
+* [Remove Clone](https://github.com/sqlcollaborative/dbaclone/wiki/Remove-Clone)
