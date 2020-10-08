@@ -7,10 +7,10 @@
 # Creating the image
 
 The following command will create an image on the same instance that hosts the source database.
-The image will be saved in the file share “\\sqldb1\psdatabaseclone\images” and during run-time a full backup will be created to get the latest data.
+The image will be saved in the file share “\\sqldb1\dbaclone\images” and during run-time a full backup will be created to get the latest data.
 	
 ```powershell
-New-DcnCImage -SourceSqlInstance SQLDB1 -SourceSqlCredential $cred -DestinationSqlInstance SQLDB1 -ImageNetworkPath \\sqldb1\dbaclone\images -Database DB1 -CreateFullBackup
+New-DcnCImage -SourceSqlInstance SQLDB1 -DestinationSqlInstance SQLDB1 -ImageNetworkPath \\sqldb1\dbaclone\images -Database DB1 -CreateFullBackup
 ```
 
  
