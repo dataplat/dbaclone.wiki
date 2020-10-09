@@ -32,28 +32,44 @@ There are pros and cons for each decision
 * Adds extra elements to the cloning infrastructure (database)
 * Extra authentication needed for database server
 
-## Configuration Wizard
-
-When the command is executed without any parameters it will prompt the user for input like a wizard.
-
-The example below shows how it’s configured using JSON files.
-	
-Set-DcnConfiguration
+## Configuration Command
 
 ### JSON files
 
 The example below will configure the module for the use of JSON files, saved on the server SQLDB1.
-	
-`Set-DcnConfiguration -InformationStore File -Path \\sqldb1\dbaclone`
+
+```powershell
+Set-DcnConfiguration -InformationStore File -Path \\sqldb1\dbaclone
+```
 
 ### SQL Server database
 
 The example below will configure the module for the use of a SQL Server database on SQLDB1.
 By default, when no database name is set, the database name will be set to “dbaclone”.
-	
-```
+
+```powershell
 $Credential = Get-Credential
 Set-DcnConfiguration -InformationStore SQL -SqlInstance SQLDB1 -SqlCredential $Credential
 ```
 
-In the example a credential was set to authenticate to the database server.
+## Configuration Wizard
+
+When the command is executed without any parameters it will prompt the user for input like a wizard.
+
+```powershell
+Set-DcnConfiguration
+```
+
+### JSON files
+
+Example result
+
+![JSON Configuration](images/configuration_json.png)
+
+### SQL Server database
+
+Example result
+
+![Database Configuration](images/configuration_database.png)
+
+In the example no credential was set to authenticate to the database server.
