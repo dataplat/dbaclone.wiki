@@ -16,4 +16,4 @@ Instead of spending hours or maybe days provisioning databases to all your devel
 
 ## How to start
 
-You can start by [download](https://github.com/sqlcollaborative/dbaclone/wiki/Download) the module and read the documentation how to manage the module.
+You can start by [downloading](https://github.com/sqlcollaborative/dbaclone/wiki/Download) the module and read the documentation how to manage the module.
