@@ -1,15 +1,6 @@
 # dbaclone?! What is that?
 
-<style type="text/css">
-    .image-left {
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
-      float: right;
-    }
-</style>
-
-![dbaclone](images/dbaclone_logo_120.png){: .image-left }
+![dbaclone](images/dbaclone_logo_120.png)
 
 dbaclone is a PowerShell module dedicated to the provisioning of databases using virtual disk technology.
 Why use this module?
