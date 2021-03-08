@@ -1,6 +1,9 @@
 # dbaclone?! What is that?
 
-dbaclone is a PowerShell module dedicated to the provisioning of databases using virtual disk technology.  
+![dbaclone](./images/dbaclone_logo.png "dbaclone"){:height="100px" width="100px"}
+
+
+dbaclone is a PowerShell module dedicated to the provisioning of databases using virtual disk technology.
 Why use this module?
 
 Provisioning databases from our production servers has been a pain since the dawn of the DBA.
