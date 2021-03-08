@@ -1,6 +1,6 @@
 # dbaclone?! What is that?
 
-![dbaclone](images/dbaclone_logo_120.png)
+<img src="https://raw.githubusercontent.com/wiki/sqlcollaborative/dbaclone/images/dbaclone_logo_120.png" align="left" with="120px" height="122px"/>
 
 dbaclone is a PowerShell module dedicated to the provisioning of databases using virtual disk technology.
 Why use this module?
